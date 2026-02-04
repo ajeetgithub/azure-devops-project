@@ -1,0 +1,3 @@
+| Name                   | Scope                 | EnforcementMode | PolicyDefinitionId                                                                     |
+| ---------------------- | --------------------- | --------------- | -------------------------------------------------------------------------------------- |
+| enforce-vm-tags-policy | /subscriptions/.../rg | Default         | /subscriptions/.../providers/Microsoft.Authorization/policyDefinitions/enforce-vm-tags |
